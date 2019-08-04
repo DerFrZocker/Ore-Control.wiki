@@ -7,3 +7,4 @@ This Wiki is in build!
 * [Biomes](https://github.com/DerFrZocker/Ore-Control/wiki/Biomes)
 * [Biome Groups](https://github.com/DerFrZocker/Ore-Control/wiki/Biome-Groups)
 * [Settings](https://github.com/DerFrZocker/Ore-Control/wiki/Settings)
+* [Permissions](https://github.com/DerFrZocker/Ore-Control/wiki/Permissions)
