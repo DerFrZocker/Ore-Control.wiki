@@ -20,4 +20,4 @@
 <br/><br/>
 `VEINS_PER_BIOME`:
 
-With `VEINS_PER_BIOME` you can set how many Veins in a biome should be generated, this overrides the `VEINS_PER_CHUNK`     setting. To use this setting, simple set a value via command or gui to the `VEINS_PER_BIOME` setting. To deactivated this setting and return to the `VEINS_PER_CHUNK` setting, use the reset function of the gui or set the value to `0`. A biome in this case is define, as a group of chunks that are connected and have the same biome.
+With `VEINS_PER_BIOME` you can set how many Veins in a biome should be generated, this overrides the `VEINS_PER_CHUNK` (or by `EMERALDS` the `MINIMUM_ORES_PER_CHUNK` and `ORES_PER_CHUNK_RANGE`) setting. To use this setting, simple set a value via command or gui to the `VEINS_PER_BIOME` setting. To deactivated this setting and return to the `VEINS_PER_CHUNK` setting, use the reset function of the gui or set the value to `0`. A biome in this case is define, as a group of chunks that are connected and have the same biome.
