@@ -9,9 +9,14 @@
 | `MINIMUM_HEIGHT`         | 0             | Group 2   | The minimum Height in which veins get generated.                                                                                                                                                                                                                     |
 | `HEIGHT_SUBTRACT_VALUE`  | 0             | Group 3   | `HEIGHT_RANGE` - `HEIGHT_SUBTRACT_VALUE` = new height range. Why exact this option is present, is unknown. This setting is only for completeness present. It is recommend not to use it. When `HEIGHT_RANGE` <= `HEIGHT_SUBTRACT_VALUE`, then the server while crash. |
 
-<br/><br/>
+
 **Group 1:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `LAPIS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE` and `ANDESITE`.
 
 **Group 2:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `IRON`, `REDSTONE`, `EMERALD`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE` and `ANDESITE`.
 
 **Group 3:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE` and `ANDESITE`.
+
+<br/><br/>
+`VEINS_PER_BIOME`:
+
+With `VEINS_PER_BIOME` you can set how many Veins in a biome should be generated, this overrides the `VEINS_PER_CHUNK`     setting. To use this setting, simple set a value via command or gui to the `VEINS_PER_BIOME` setting. To deactivated this setting and return to the `VEINS_PER_CHUNK` setting, use the reset function of the gui or set the value to `0`. A biome in this case is define, as a group of chunks that are connected and have the same biome.
