@@ -8,6 +8,7 @@
 | `ORES_PER_CHUNK_RANGE`   | 1             | `EMERALD` | The range of tries to generate an emerald ore. (`MINIMUM_ORES_PER_CHUNK` + Random(`ORES_PER_CHUNK_RANGE`) = amount of tries)                                                                                                                                           |
 | `MINIMUM_HEIGHT`         | 0             | Group 2   | The minimum Height in which veins get generated.                                                                                                                                                                                                                     |
 | `HEIGHT_SUBTRACT_VALUE`  | 0             | Group 3   | `HEIGHT_RANGE` - `HEIGHT_SUBTRACT_VALUE` = new height range. Why exact this option is present, is unknown. This setting is only for completeness present. It is recommend not to use it. When `HEIGHT_RANGE` <= `HEIGHT_SUBTRACT_VALUE`, then the server while crash. |
+| `VEINS_PER_BIOME`         | 0            | All       | The amount of tries to generate a vein, per biome. Not all tries are successful.|
 
 
 **Group 1:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `LAPIS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE` and `ANDESITE`.
