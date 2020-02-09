@@ -3,7 +3,7 @@
 | `OCEAN`                            |       |                 |
 | `PLAINS`                           |       |                 |
 | `DESERT`                           |       |                 |
-| `MOUNTAINS`                        |       | `EMERALD`       |
+| `MOUNTAINS`                        |       | `EMERALD` and `INFESTED_STONE` |
 | `FOREST`                           |       |                 |
 | `TAIGA`                            |       |                 |
 | `SWAMP`                            |       |                 |
@@ -18,7 +18,7 @@
 | `DESERT_HILLS`                     |       |                 |
 | `WOODED_HILLS`                     |       |                 |
 | `TAIGA_HILLS`                      |       |                 |
-| `MOUNTAIN_EDGE`                    |       | `EMERALD`       |
+| `MOUNTAIN_EDGE`                    |       | `EMERALD` and `INFESTED_STONE` |
 | `JUNGLE`                           |       |                 |
 | `JUNGLE_HILLS`                     |       |                 |
 | `JUNGLE_EDGE`                      |       |                 |
@@ -32,7 +32,7 @@
 | `SNOWY_TAIGA_HILLS`                |       |                 |
 | `GIANT_TREE_TAIGA`                 |       |                 |
 | `GIANT_TREE_TAIGA_HILLS`           |       |                 |
-| `WOODED_MOUNTAINS`                 |       | `EMERALD`       |
+| `WOODED_MOUNTAINS`                 |       | `EMERALD` and `INFESTED_STONE` |
 | `SAVANNA`                          |       |                 |
 | `SAVANNA_PLATEAU`                  |       |                 |
 | `BADLANDS`                         |       | `GOLD_BADLANDS` |
@@ -47,7 +47,7 @@
 | `DEEP_FROZEN_OCEAN`                |       |                 |
 | `SUNFLOWER_PLAINS`                 |       |                 |
 | `DESERT_LAKES`                     |       |                 |
-| `GRAVELLY_MOUNTAINS`               |       | `EMERALD`       |
+| `GRAVELLY_MOUNTAINS`               |       | `EMERALD` and `INFESTED_STONE` |
 | `FLOWER_FOREST`                    |       |                 |
 | `TAIGA_MOUNTAINS`                  |       |                 |
 | `SWAMP_HILLS`                      |       |                 |
@@ -60,7 +60,7 @@
 | `SNOWY_TAIGA_MOUNTAINS`            |       |                 |
 | `GIANT_SPRUCE_TAIGA`               |       |                 |
 | `GIANT_SPRUCE_TAIGA_HILLS`         |       |                 |
-| `MODIFIED_GRAVELLY_MOUNTAINS`      |       | `EMERALD`       |
+| `MODIFIED_GRAVELLY_MOUNTAINS`      |       | `EMERALD` and `INFESTED_STONE` |
 | `SHATTERED_SAVANNA`                |       |                 |
 | `SHATTERED_SAVANNA_PLATEAU`        |       |                 |
 | `ERODED_BADLANDS`                  |       | `GOLD_BADLANDS` |
@@ -68,6 +68,7 @@
 | `MODIFIED_BADLANDS_PLATEAU`        |       | `GOLD_BADLANDS` |
 | `BAMBOO_JUNGLE`                    | 1.14  |                 |
 | `BAMBOO_JUNGLE_HILLS`              | 1.14  |                 |
+| `NETHER`                           |       | `NETHER_QUARTZ` and `MAGMA`|
 
 <br/><br/>
-Special Ores are Ores that only appear in certain biomes. At the moment are this the Emerald Ores and the extra Gold that spawn in badlands biomes.
+Special Ores are Ores that only appear in certain biomes. At the moment are this the Emerald Ores, Infested stone, the extra Gold that spawn in badlands biomes, Nether quartz and Magma blocks.
