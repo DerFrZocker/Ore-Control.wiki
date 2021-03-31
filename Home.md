@@ -9,3 +9,5 @@ You are welcome to contribute this wiki. If you contribute to this wiki, you wil
 * [Biome Groups](https://github.com/DerFrZocker/Ore-Control/wiki/Biome-Groups)
 * [Settings](https://github.com/DerFrZocker/Ore-Control/wiki/Settings)
 * [Permissions](https://github.com/DerFrZocker/Ore-Control/wiki/Permissions)
+* [Vein Size](https://github.com/DerFrZocker/Ore-Control/wiki/Vein-Size)
+* [Generation Flow Chart](https://github.com/DerFrZocker/Ore-Control/wiki/Generation-Flow-Chart)
