@@ -1,7 +1,6 @@
 # Ore-Control
 
-This Wiki is in build!
-You are welcome to contribute this wiki. If you contribute to this wiki, you will be added as Contributor on the spigot resource page of this plugin
+This Wiki is outdated!
 
 * [Installation](https://github.com/DerFrZocker/Ore-Control/wiki/Installation)
 * [Commands](https://github.com/DerFrZocker/Ore-Control/wiki/Commands)
