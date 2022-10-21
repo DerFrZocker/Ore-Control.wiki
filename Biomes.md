@@ -71,4 +71,5 @@
 | `NETHER`                           |       | `NETHER_QUARTZ` and `MAGMA`|
 
 <br/><br/>
-Special Ores are Ores that only appear in certain biomes. At the moment are this the Emerald Ores, Infested stone, the extra Gold that spawn in badlands biomes, Nether quartz and Magma blocks.
+Special Ores are Ores that only appear in certain biomes. At the moment are this the Emerald Ores, Infested stone, the
+extra Gold that spawn in badlands biomes, Nether quartz and Magma blocks.

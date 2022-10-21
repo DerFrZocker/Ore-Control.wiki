@@ -12,14 +12,20 @@
 | `SEA_LEVEL_DIVIDER`|0 | `MAGMA` | The value by which the sea level is divided. The default sea level is 63 |
 | `SEA_LEVEL_ADDER` |none | `MAGMA`| The value which gets added to the result of 63 / `SEA_LEVEL_DIVIDER`|
 
+**Group 1:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `LAPIS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`
+, `DIORITE`, `ANDESITE`, `NETHER_QUARTZ`, `INFESTED_STONE` and `MAGMA`.
 
-**Group 1:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `LAPIS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE`, `ANDESITE`, `NETHER_QUARTZ`, `INFESTED_STONE` and `MAGMA`.
+**Group 2:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `IRON`, `REDSTONE`, `EMERALD`, `DIRT`, `GRAVEL`, `GRANITE`
+, `DIORITE`, `ANDESITE`, `NETHER_QUARTZ` and `INFESTED_STONE`.
 
-**Group 2:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `IRON`, `REDSTONE`, `EMERALD`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE`, `ANDESITE`, `NETHER_QUARTZ` and `INFESTED_STONE`.
-
-**Group 3:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE`, `ANDESITE`, `NETHER_QUARTZ` and `INFESTED_STONE`.
+**Group 3:** `DIAMOND`, `COAL`, `GOLD`, `GOLD_BADLANDS`, `IRON`, `REDSTONE`, `DIRT`, `GRAVEL`, `GRANITE`, `DIORITE`
+, `ANDESITE`, `NETHER_QUARTZ` and `INFESTED_STONE`.
 
 <br/><br/>
 `VEINS_PER_BIOME`:
 
-With `VEINS_PER_BIOME` you can set how many Veins in a biome should be generated, this overrides the `VEINS_PER_CHUNK` (or by `EMERALDS` the `MINIMUM_ORES_PER_CHUNK` and `ORES_PER_CHUNK_RANGE`) setting. To use this setting, simple set a value via command or gui to the `VEINS_PER_BIOME` setting. To deactivated this setting and return to the `VEINS_PER_CHUNK` setting, use the reset function of the gui or set the value to `0`. A biome in this case is define, as a group of chunks that are connected and have the same biome.
+With `VEINS_PER_BIOME` you can set how many Veins in a biome should be generated, this overrides the `VEINS_PER_CHUNK` (
+or by `EMERALDS` the `MINIMUM_ORES_PER_CHUNK` and `ORES_PER_CHUNK_RANGE`) setting. To use this setting, simple set a
+value via command or gui to the `VEINS_PER_BIOME` setting. To deactivated this setting and return to
+the `VEINS_PER_CHUNK` setting, use the reset function of the gui or set the value to `0`. A biome in this case is
+define, as a group of chunks that are connected and have the same biome.
