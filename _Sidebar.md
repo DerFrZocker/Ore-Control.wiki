@@ -1,0 +1,6 @@
+- [The Basics](The-Basics.md)
+- Generators
+  - Minecraft:
+    - [Ore](Generator:-Minecraft:-Ore.md)
+    - [Scattered Ore](Generator:-Minecraft:-Scattered-Ore.md)
+    - [Glowstone Blob](Generator:-Minecraft:-Glowstone-Blob.md)
