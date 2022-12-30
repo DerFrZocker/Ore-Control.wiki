@@ -19,7 +19,7 @@ It generates single blocks of ores around a center block. Were each additional-g
 <br>
 **Value-Range:** [0, ∞)
 
-Other than by the [`minecraft:ore`](Generator:-Minecraft:-Ore.md) generator, by the scattered ore generator the size directly indicates how many blocks of ores are maximal generated. With the amount of blocks being generated laying between 0 and the set size.
+Other than by the [`minecraft:ore`](../Generator:-Minecraft:-Ore) generator, by the scattered ore generator the size directly indicates how many blocks of ores are maximal generated. With the amount of blocks being generated laying between 0 and the set size.
 
 ### Discard Chance On Air Exposure
 **Value-Type:** [Float](//TODO)
