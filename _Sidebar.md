@@ -7,3 +7,4 @@
 - Placement Modifiers:
   - Minecraft:
     - [Count](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Count)
+    - [Rarity Filter](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Rarity-Filter)
