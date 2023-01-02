@@ -1,6 +1,9 @@
 - [The Basics](https://github.com/DerFrZocker/Ore-Control/wiki/The-Basics)
-- Generators
+- Generators:
   - Minecraft:
     - [Ore](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Ore)
     - [Scattered Ore](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Scattered-Ore)
     - [Glowstone Blob](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Glowstone-Blob)
+- Placement Modifiers:
+  - Minecraft:
+    - [Count](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Count)
