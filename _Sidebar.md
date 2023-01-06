@@ -8,5 +8,6 @@
   - Minecraft:
     - [Count](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Count)
     - [Rarity Filter](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Rarity-Filter)
+    - [Height Range](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Height-Range)
   - Feature:
     - [Activation](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Feature:-Activation)
