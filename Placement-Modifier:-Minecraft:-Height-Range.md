@@ -12,7 +12,7 @@ The height range placement modifier will take a location and outputs the locatio
 
 ## Settings
 ### Height
-**Value-Type:** [Integer](//TODO)
+**Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** (-∞, ∞)
 

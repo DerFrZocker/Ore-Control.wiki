@@ -12,7 +12,7 @@ The count placement modifier is one of the simpler placement modifiers. It will 
 
 ## Settings
 ### Count
-**Value-Type:** [Integer](//TODO)
+**Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** [0, ∞)
 

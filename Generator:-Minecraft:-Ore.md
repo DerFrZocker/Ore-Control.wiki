@@ -15,7 +15,7 @@ The generated shape is an ellipsoid, which is randomly rotated on all axis.
 
 ## Settings
 ### Size
-**Value-Type:** [Integer](//TODO)
+**Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** [0, ∞)
 

@@ -11,3 +11,5 @@
     - [Height Range](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Height-Range)
   - Feature:
     - [Activation](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Feature:-Activation)
+- Value Types:
+  - [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)

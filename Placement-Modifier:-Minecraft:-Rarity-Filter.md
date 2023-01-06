@@ -12,7 +12,7 @@ The rarity filter placement modifier can be used when a feature should only rare
 
 ## Settings
 ### Chance
-**Value-Type:** [Integer](//TODO)
+**Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** [0, ∞)
 

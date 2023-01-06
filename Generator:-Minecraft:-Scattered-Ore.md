@@ -15,7 +15,7 @@ It generates single blocks of ores around a center block. Were each additional-g
 
 ## Settings
 ### Size
-**Value-Type:** [Integer](//TODO)
+**Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** [0, ∞)
 
