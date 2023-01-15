@@ -49,6 +49,13 @@ This setting can be used if an ore vein should not be able to be spotted from a 
 
 ## Pictures
 
+Difference between Discard Chance On Air Exposure of 0 and 1:
+
+<p>
+
+<img src="https://i.imgur.com/aGM7kdW.png" alt="Ore generation with Discard Chance On Air Exposure set to 0, the diamond ore is visible from a cave" width="650">
+<img src="https://i.imgur.com/IMDGb8v.png" alt="Ore generation with Discard Chance On Air Exposure set to 1, the diamond ore is not visible from a cave" width="650">
+
 ## File Configuration
 
 **Configuration**
