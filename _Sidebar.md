@@ -1,4 +1,5 @@
 - [The Basics](https://github.com/DerFrZocker/Ore-Control/wiki/The-Basics)
+- [Inventory Gui Screens Explained](https://github.com/DerFrZocker/Ore-Control/wiki/Inventory-Gui-Screens-Explained)
 - Generators:
   - Minecraft:
     - [Ore](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Ore)
