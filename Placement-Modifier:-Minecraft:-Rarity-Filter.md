@@ -20,12 +20,12 @@ The chance determines how often a feature should be placed, the chance is used a
 
 ## Example Settings
 
-| Feature                        | Count |
-|--------------------------------|:-----:|
-| `minecraft:ore_diamond_large`  |   9   |
-| `minecraft:ore_andesite_upper` |   6   |
-| `minecraft:ore_diorite_upper`  |   6   |
-| `minecraft:ore_granite_upper`  |   6   |
+| Feature                        | Chance |
+|--------------------------------|:------:|
+| `minecraft:ore_diamond_large`  |   9    |
+| `minecraft:ore_andesite_upper` |   6    |
+| `minecraft:ore_diorite_upper`  |   6    |
+| `minecraft:ore_granite_upper`  |   6    |
 
 ## File Configuration
 
