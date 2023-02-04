@@ -3,8 +3,9 @@
 1. [Overview](#overview)
 2. [How To Open The Gui](#how-to-open-the-gui)
 3. [Screens](#screens)
-    1. [Choose A Language](#choose-a-language)
-    2. [Choose A Config](#choose-a-config)
+   1. [Choose A Language](#choose-a-language)
+   2. [Choose A Config](#choose-a-config)
+   3. [Choose A Type](#choose-a-type)
 
 ## Overview
 
@@ -109,5 +110,58 @@ By left-clicking the Language item you can select your personal language.
 ##### Useful Links
 
 <img src="https://i.imgur.com/7iXHh53.png" alt="Choose A Config Screen Useful Links item close up" height="75">
+
+The Useful Links item is present on most screens and when left-clicked, closes the inventory gui and displays some useful links related to the screen the item is present.
+
+### Choose A Type
+
+<img src="https://i.imgur.com/fexpvJj.png" alt="Choose A Type Screen, highlighting the back item, extra values item, biome specific item, while world item and useful links item" width="650">
+
+The Choose A Type screen is opened after you chose a world config or the global config in the Choose A Config screen.
+In this screen you have two main options.
+You can either choose to change the feature generation for the whole world or on a per biome basic. To select one option simply left-click on the corresponding item.
+
+<p>
+
+Similar to how world specific settings have a higher priority than global settings, biome specific settings have a higher priority than whole world settings. The resolution of this priority is on a per settings basis.
+
+<p>
+
+There is also the option to change some extra values, such as disabling big ore veins from generation. To open the extra values menu simply left-click the item.
+
+#### Items
+
+The following items are present in the screen.
+
+##### Biome Specific
+
+<img src="https://i.imgur.com/PlkgMpF.png" alt="Choose A Type Screen Biome Specific item close up" height="75">
+
+The Biome Specific item allows to change settings on a per biome level.
+To open the biome selection simply left-click the item.
+
+##### Whole World
+
+<img src="https://i.imgur.com/sO7ynZR.png" alt="Choose A Type Screen World World item close up" height="75">
+
+The Whole World item allows to change settings for the whole word.
+To open the feature selection simply left-click the item.
+
+##### Extra Values
+
+<img src="https://i.imgur.com/qK1vEQI.png" alt="Choose A Type Screen Extra Values item close up" height="75">
+
+The Extra Values item allows to change some special settings of a world.
+To open the extra values selection simply left-click the item.
+
+##### Back
+
+<img src="https://i.imgur.com/86atXqH.png" alt="Choose A Type Screen Back item close up" height="75">
+
+By left-clicking the Back item you go back to the Choose A Config screen.
+
+##### Useful Links
+
+<img src="https://i.imgur.com/tPx66rk.png" alt="Choose A Type Screen Useful Links item close up" height="75">
 
 The Useful Links item is present on most screens and when left-clicked, closes the inventory gui and displays some useful links related to the screen the item is present.
