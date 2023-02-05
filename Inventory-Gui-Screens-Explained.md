@@ -6,6 +6,7 @@
    1. [Choose A Language](#choose-a-language)
    2. [Choose A Config](#choose-a-config)
    3. [Choose A Type](#choose-a-type)
+   4. [Choose A Biome](#choose-a-biome)
 
 ## Overview
 
@@ -142,7 +143,7 @@ To open the biome selection simply left-click the item.
 
 ##### Whole World
 
-<img src="https://i.imgur.com/sO7ynZR.png" alt="Choose A Type Screen World World item close up" height="75">
+<img src="https://i.imgur.com/sO7ynZR.png" alt="Choose A Type Screen Whole World item close up" height="75">
 
 The Whole World item allows to change settings for the whole word.
 To open the feature selection simply left-click the item.
@@ -163,5 +164,59 @@ By left-clicking the Back item you go back to the Choose A Config screen.
 ##### Useful Links
 
 <img src="https://i.imgur.com/tPx66rk.png" alt="Choose A Type Screen Useful Links item close up" height="75">
+
+The Useful Links item is present on most screens and when left-clicked, closes the inventory gui and displays some useful links related to the screen the item is present.
+
+### Choose A Biome
+
+<img src="https://i.imgur.com/T34mFnk.png" alt="Choose A Biome Screen, highlighting the back item, previous page item, next page item, biome items and useful links item" width="650">
+
+The Choose A Biome screen is opened after you choose the biome specific option in the Choose A Type screen.
+In this screen you can select the biome you want to change the generation of.
+Only biomes which are present in the world (or all biomes if the global config was chosen) are shown.
+To select a biome simply left-click the corresponding item.
+
+<p>
+
+Since there are many biomes, there are several pages of biomes from which you can choose.
+To change the page simply left-click on the previous page or next page item on the upper corners.
+
+
+#### Items
+
+The following items are present in the screen.
+
+##### Biomes
+
+<img src="https://i.imgur.com/HZzVxeB.png" alt="Choose A Biome Screen Biome item close up" height="75">
+
+The Biomes items are a selection of multiple different items, each representing a different biome, which is present in the selected world config (or all biomes of the server if the global config was chosen).
+To select a biome simply left-click the corresponding biome item.
+
+##### Previous Page
+
+<img src="https://i.imgur.com/Y3lsbdm.png" alt="Choose A Biome Screen Previous Page item close up" height="75">
+
+The Previous Page item allows to change the current page of shown biomes.
+It is only present if it is not the first page.
+To go to the previous page simply left-click the item.
+
+##### Previous Page
+
+<img src="https://i.imgur.com/0z3HO38.png" alt="Choose A Biome Screen Next Page item close up" height="75">
+
+The Next Page item allows to change the current page of shown biomes.
+It is only present if it is not the last page.
+To go to the next page simply left-click the item.
+
+##### Back
+
+<img src="https://i.imgur.com/KzVmgB9.png" alt="Choose A Biome Screen Back item close up" height="75">
+
+By left-clicking the Back item you go back to the Choose A Type screen.
+
+##### Useful Links
+
+<img src="https://i.imgur.com/kgVZJTM.png" alt="Choose A Biome Screen Useful Links item close up" height="75">
 
 The Useful Links item is present on most screens and when left-clicked, closes the inventory gui and displays some useful links related to the screen the item is present.
