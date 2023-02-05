@@ -7,6 +7,7 @@
    2. [Choose A Config](#choose-a-config)
    3. [Choose A Type](#choose-a-type)
    4. [Choose A Biome](#choose-a-biome)
+   5. [Choose A Feature](#choose-a-feature)
 
 ## Overview
 
@@ -201,7 +202,7 @@ The Previous Page item allows to change the current page of shown biomes.
 It is only present if it is not the first page.
 To go to the previous page simply left-click the item.
 
-##### Previous Page
+##### Next Page
 
 <img src="https://i.imgur.com/0z3HO38.png" alt="Choose A Biome Screen Next Page item close up" height="75">
 
@@ -218,5 +219,70 @@ By left-clicking the Back item you go back to the Choose A Type screen.
 ##### Useful Links
 
 <img src="https://i.imgur.com/kgVZJTM.png" alt="Choose A Biome Screen Useful Links item close up" height="75">
+
+The Useful Links item is present on most screens and when left-clicked, closes the inventory gui and displays some useful links related to the screen the item is present.
+
+### Choose A Feature
+
+<img src="https://i.imgur.com/aqq9tvd.png" alt="Choose A Feature Screen, highlighting the back item, previous page item, next page item, feature items and useful links item" width="650">
+
+The Choose A Feature screen is opened after you choose the whole world option in the Choose A Type screen or choose a biome in the Choose A Biome screen.
+In this screen you can select the feature you want to change the generation of.
+Only features which are present in the world (or in the biome if a specific biome was chosen) are shown.
+To select a feature simply left-click the corresponding item.
+
+<p>
+
+Since there are many features, there are several pages of features from which you can choose.
+To change the page simply left-click on the previous page or next page item on the upper corners.
+
+
+#### Items
+
+The following items are present in the screen.
+
+##### Features
+
+<img src="https://i.imgur.com/SKNcZZM.png" alt="Choose A Feature Screen Feature item close up" height="337">
+
+The Feature items are a selection of multiple different items, each representing a different feature, which is present in the selected world config (or the biome if one was chosen).
+The item shows the current settings of the feature, where the color indicates the origin of the setting.
+
+Short description of the colors:
+- Green: Whole world setting
+- Dark Green: Biome specific setting
+- Blue: Global world setting
+- Dark Blue: Global biome specific setting
+- Red: Default setting
+- Dark Purple: Default biome specific setting
+- Gray: Unknown
+
+To select a feature simply left-click the corresponding biome item.
+
+##### Previous Page
+
+<img src="https://i.imgur.com/0fkAK42.png" alt="Choose A Feature Screen Previous Page item close up" height="75">
+
+The Previous Page item allows to change the current page of shown features.
+It is only present if it is not the first page.
+To go to the previous page simply left-click the item.
+
+##### Next Page
+
+<img src="https://i.imgur.com/nQFsThY.png" alt="Choose A Feature Screen Next Page item close up" height="75">
+
+The Next Page item allows to change the current page of shown features.
+It is only present if it is not the last page.
+To go to the next page simply left-click the item.
+
+##### Back
+
+<img src="https://i.imgur.com/6ihLaoZ.png" alt="Choose A Feature Screen Back item close up" height="75">
+
+By left-clicking the Back item you go back to the Choose A Type or Choose A Biome screen.
+
+##### Useful Links
+
+<img src="https://i.imgur.com/fZuDKzl.png" alt="Choose A Feature Screen Useful Links item close up" height="75">
 
 The Useful Links item is present on most screens and when left-clicked, closes the inventory gui and displays some useful links related to the screen the item is present.
