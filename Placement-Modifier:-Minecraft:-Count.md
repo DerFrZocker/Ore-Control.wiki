@@ -8,7 +8,12 @@
 ## Description
 **Key:** `minecraft:count`
 
-The count placement modifier is one of the simpler placement modifiers. It will take a location and outputs the same locations multiple times as set by the count setting.
+The count placement modifier is one of the simpler placement modifiers.
+It will take a location and outputs the same locations multiple times as set by the count setting.
+
+In Minecraft default features this placement modifier is used to set how often a feature should spawn in a chunk.
+<br>
+_**Note:**_ A feature can generate less in a chunk, than specific with this placement modifier, if other criteria are not satisfied.
 
 ## Settings
 ### Count
