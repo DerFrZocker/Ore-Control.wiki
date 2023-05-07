@@ -1,4 +1,5 @@
 #### Table of Contents
+
 1. [Description](#description)
 2. [Settings](#Settings)
     1. [Height](#height)
@@ -6,17 +7,22 @@
 4. [File Configuration](#file-configuration)
 
 ## Description
+
 **Key:** `minecraft:height_range`
 
-The height range placement modifier will take a location and outputs the locations with the y value set to the one of the height range setting.
+The height range placement modifier will take a location and outputs the locations with the y value set to the one of
+the height range setting.
 
 ## Settings
+
 ### Height
+
 **Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** (-∞, ∞)
 
-The height determines to which value the y-axis of the location should be set. In vanilla this setting is usually used with the `feature:trapezoid_integer` or `feature:uniform_integer` value type.
+The height determines to which value the y-axis of the location should be set. In vanilla this setting is usually used
+with the `feature:trapezoid_integer` or `feature:uniform_integer` value type.
 
 ## Example Settings
 
@@ -123,12 +129,14 @@ The height determines to which value the y-axis of the location should be set. I
 ## File Configuration
 
 **Configuration**
+
 ```json
 "height": <integer value>,
 "placement_modifier_type": "minecraft:height_range"
 ```
 
 **Full Example**
+
 ```json
 "placement_modifier_configurations": [
   {

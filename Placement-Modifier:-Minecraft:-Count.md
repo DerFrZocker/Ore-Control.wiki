@@ -1,4 +1,5 @@
 #### Table of Contents
+
 1. [Description](#description)
 2. [Settings](#Settings)
     1. [Count](#count)
@@ -6,6 +7,7 @@
 4. [File Configuration](#file-configuration)
 
 ## Description
+
 **Key:** `minecraft:count`
 
 The count placement modifier is one of the simpler placement modifiers.
@@ -13,10 +15,13 @@ It will take a location and outputs the same locations multiple times as set by 
 
 In Minecraft default features this placement modifier is used to set how often a feature should spawn in a chunk.
 <br>
-_**Note:**_ A feature can generate less in a chunk, than specific with this placement modifier, if other criteria are not satisfied.
+_**Note:**_ A feature can generate less in a chunk, than specific with this placement modifier, if other criteria are
+not satisfied.
 
 ## Settings
+
 ### Count
+
 **Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** [0, ∞)
@@ -41,12 +46,14 @@ The count determines how often the given location should be returned.
 ## File Configuration
 
 **Configuration**
+
 ```json
 "count": <integer value>,
 "placement_modifier_type": "minecraft:count"
 ```
 
 **Full Example**
+
 ```json
 "placement_modifier_configurations": [
   {

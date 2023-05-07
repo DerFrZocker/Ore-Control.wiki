@@ -1,4 +1,5 @@
 #### Table of Contents
+
 1. [Description](#description)
 2. [Settings](#Settings)
     1. [Size](#size)
@@ -8,29 +9,41 @@
 5. [File Configuration](#file-configuration)
 
 ## Description
+
 **Key:** `minecraft:ore`
 
 The ore generator is the most used generator to generate all kinds of ore features such as iron, coal, diamonds, etc.
 The generated shape is an ellipsoid, which is randomly rotated on all axis.
 
 ## Settings
+
 ### Size
+
 **Value-Type:** [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
 <br>
 **Value-Range:** [0, ∞)
 
-The size determines how large a single ore vein gets, the higher the value the larger the vein and the larger the amount of blocks the vein has.
+The size determines how large a single ore vein gets, the higher the value the larger the vein and the larger the amount
+of blocks the vein has.
 
-It is important to note, that the size value is **not** the amount of blocks which are generated, you can find a list with size values and the average amount of blocks generated [here.](https://docs.google.com/spreadsheets/d/1F_XFQ-B8uPK1deYelELyGuuTiuQYPGNrcEqu9TC_KIM/edit?usp=sharing) Furthermore, a size value of 2 and lower results in a vein with no blocks / no vein at all.
+It is important to note, that the size value is **not** the amount of blocks which are generated, you can find a list
+with size values and the average amount of blocks
+generated [here.](https://docs.google.com/spreadsheets/d/1F_XFQ-B8uPK1deYelELyGuuTiuQYPGNrcEqu9TC_KIM/edit?usp=sharing)
+Furthermore, a size value of 2 and lower results in a vein with no blocks / no vein at all.
 
 ### Discard Chance On Air Exposure
+
 **Value-Type:** [Float](//TODO)
 <br>
 **Value-Range:** [0, 1]
 
-The discard chance on air exposure controls, how likely it is that an ore block has air nearby and is thereby visible from a cave or similar. 0 hereby means there is 0% chance the ore is discarded and will be placed regardless if air is nearby or not, 0.5 means there is a 50% chance and 1 results in a 100% chance for the ore being discarded, when air is nearby.
+The discard chance on air exposure controls, how likely it is that an ore block has air nearby and is thereby visible
+from a cave or similar. 0 hereby means there is 0% chance the ore is discarded and will be placed regardless if air is
+nearby or not, 0.5 means there is a 50% chance and 1 results in a 100% chance for the ore being discarded, when air is
+nearby.
 
-This setting can be used if an ore vein should not be able to be spotted from a cave, but rather from strip mining or similar.
+This setting can be used if an ore vein should not be able to be spotted from a cave, but rather from strip mining or
+similar.
 
 ## Example Settings
 
@@ -59,6 +72,7 @@ Difference between Discard Chance On Air Exposure of 0 and 1:
 ## File Configuration
 
 **Configuration**
+
 ```json
 "size": <integer value>,
 "discard_chance_on_air_exposure": <float value>,
@@ -66,6 +80,7 @@ Difference between Discard Chance On Air Exposure of 0 and 1:
 ```
 
 **Full Example**
+
 ```json
 "feature_generator_configuration": {
   "size": {
