@@ -1,12 +1,18 @@
 # Ore-Control
 
-This Wiki is outdated!
-
-* [Installation](https://github.com/DerFrZocker/Ore-Control/wiki/Installation)
-* [Commands](https://github.com/DerFrZocker/Ore-Control/wiki/Commands)
-* [Biomes](https://github.com/DerFrZocker/Ore-Control/wiki/Biomes)
-* [Biome Groups](https://github.com/DerFrZocker/Ore-Control/wiki/Biome-Groups)
-* [Settings](https://github.com/DerFrZocker/Ore-Control/wiki/Settings)
-* [Permissions](https://github.com/DerFrZocker/Ore-Control/wiki/Permissions)
-* [Vein Size](https://github.com/DerFrZocker/Ore-Control/wiki/Vein-Size)
-* [Generation Flow Chart](https://github.com/DerFrZocker/Ore-Control/wiki/Generation-Flow-Chart)
+- [Common Questions](https://github.com/DerFrZocker/Ore-Control/wiki/Common-Questions)
+- [Inventory Gui Screens Explained](https://github.com/DerFrZocker/Ore-Control/wiki/Inventory-Gui-Screens-Explained)
+- Generators:
+    - Minecraft:
+        - [Ore](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Ore)
+        - [Scattered Ore](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Scattered-Ore)
+        - [Glowstone Blob](https://github.com/DerFrZocker/Ore-Control/wiki/Generator:-Minecraft:-Glowstone-Blob)
+- Placement Modifiers:
+    - Minecraft:
+        - [Count](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Count)
+        - [Rarity Filter](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Rarity-Filter)
+        - [Height Range](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Minecraft:-Height-Range)
+    - Feature:
+        - [Activation](https://github.com/DerFrZocker/Ore-Control/wiki/Placement-Modifier:-Feature:-Activation)
+- Value Types:
+    - [Integer](https://github.com/DerFrZocker/Ore-Control/wiki/Value-Type:-Integer)
